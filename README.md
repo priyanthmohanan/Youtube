@@ -1,0 +1,3 @@
+-Initialized youtube-clone project
+-Buit Head,body,sidebar,main-container components
+-Buit UI of Head component.
