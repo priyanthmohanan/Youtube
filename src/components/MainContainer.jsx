@@ -1,12 +1,12 @@
 import React from 'react'
 import VideoContainer from './VideoContainer'
-import ButtonList from './ButtonList'
+import ButtonList from './ButtonList';
 
 const MainContainer = () => {
   return (
     <div>
-        <ButtonList />
-        <VideoContainer />
+      <ButtonList />
+      <VideoContainer />
     </div>
   )
 }

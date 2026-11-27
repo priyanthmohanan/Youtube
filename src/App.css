@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.sidebar-scroll:hover {
+  scrollbar-color: #9ca3af transparent;
+}
