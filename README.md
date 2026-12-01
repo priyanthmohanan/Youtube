@@ -1,3 +1,7 @@
 -Initialized youtube-clone project
 -Buit Head,body,sidebar,main-container components
--Buit UI of Head component.
+-Buit UI of Head component
+-Built Youtube landing page
+-Built Youtube video watch page
+-Built Autocomplete search input with cache
+-Buit nested comments like reddit

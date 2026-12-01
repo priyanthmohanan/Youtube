@@ -1,45 +1,25 @@
-import React from 'react'
-import { useSelector } from 'react-redux'
-import { Link } from 'react-router-dom'
+import React from "react";
+import { useSelector } from "react-redux";
 
-const itemClass =
-  "block px-3 py-2 rounded-lg cursor-pointer transition-colors duration-200 hover:bg-gray-200";
+import { Link } from "react-router-dom";
+
+const itemClass = "block px-3 py-2 rounded-lg cursor-pointer transition-colors duration-200 hover:bg-gray-200";
 
 const sections = [
   {
-    items: [
-      { name: "Home", to: "/" },
-      { name: "Shorts" },
-      { name: "Videos" },
-      { name: "Live" },
-    ],
+    items: [{ name: "Home", to: "/" }, { name: "Shorts" }, { name: "Videos" }, { name: "Live" }],
   },
   {
     title: "Subscriptions",
-    items: [
-      { name: "Music" },
-      { name: "Sports" },
-      { name: "Gaming" },
-      { name: "Movies" },
-    ],
+    items: [{ name: "Music" }, { name: "Sports" }, { name: "Gaming" }, { name: "Movies" }],
   },
   {
     title: "Explore",
-    items: [
-      { name: "Movies & TV" },
-      { name: "Podcasts" },
-      { name: "Playables" },
-      { name: "Memberships" },
-    ],
+    items: [{ name: "Movies & TV" }, { name: "Podcasts" }, { name: "Playables" }, { name: "Memberships" }],
   },
   {
     title: "More from YouTube",
-    items: [
-      { name: "YouTube Premium" },
-      { name: "YouTube Music" },
-      { name: "YouTube Kids" },
-      { name: "YouTube Labs" },
-    ],
+    items: [{ name: "YouTube Premium" }, { name: "YouTube Music" }, { name: "YouTube Kids" }, { name: "YouTube Labs" }],
   },
 ];
 
@@ -50,7 +30,10 @@ const SidebarSection = ({ title, items }) => (
       {items.map(({ name, to }) => (
         <li key={name}>
           {to ? (
-            <Link to={to} className={itemClass}>
+            <Link
+              to={to}
+              className={itemClass}
+            >
               {name}
             </Link>
           ) : (
@@ -72,10 +55,13 @@ const Sidebar = () => {
         ${isMenuOpen ? "translate-x-0 shadow-lg" : "-translate-x-full"}`}
     >
       {sections.map((section, i) => (
-        <SidebarSection key={section.title || i} {...section} />
+        <SidebarSection
+          key={section.title || i}
+          {...section}
+        />
       ))}
     </div>
-  )
-}
+  );
+};
 
-export default Sidebar
+export default Sidebar;

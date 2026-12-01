@@ -1,14 +1,12 @@
-import { Provider } from 'react-redux';
-import './App.css';
-import Body from './components/Body';
-import appStore from './utils/appStore';
-import { createBrowserRouter, RouterProvider } from 'react-router-dom';
-import MainContainer from './components/MainContainer';
-import WatchPage from './components/WatchPage';
-
+import { Provider } from "react-redux";
+import "./App.css";
+import Body from "./components/Body";
+import appStore from "./utils/appStore";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import MainContainer from "./components/MainContainer";
+import WatchPage from "./components/WatchPage";
 
 function App() {
-
   const appRouter = createBrowserRouter([
     {
       path: "/",
@@ -16,22 +14,22 @@ function App() {
       children: [
         {
           path: "/",
-          element: <MainContainer />
+          element: <MainContainer />,
         },
         {
           path: "/watch",
-          element: <WatchPage />
-        }
-      ]
-    }
-  ])
+          element: <WatchPage />,
+        },
+      ],
+    },
+  ]);
 
-
-  return <>
-    <Provider store={appStore}>
-      <RouterProvider router={appRouter}>
-      </RouterProvider>
-    </Provider>
-  </>
+  return (
+    <>
+      <Provider store={appStore}>
+        <RouterProvider router={appRouter}></RouterProvider>
+      </Provider>
+    </>
+  );
 }
 export default App;
