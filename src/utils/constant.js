@@ -4,6 +4,8 @@ export const YOUTUBE_SEARCH_API = import.meta.env.VITE_YOUTUBE_SEARCH_API;
 export const YOUTUBE_VIDEO_BY_ID_API_URL = import.meta.env.VITE_YOUTUBE_VIDEO_BY_ID_API_URL;
 export const YOUTUBE_SEARCH_API_URL = import.meta.env.VITE_YOUTUBE_SEARCH_API_URL;
 
+export const OFFSET_LIMIT = 20;
+
  export const commentsData = [
   {
     name: "Arjun Mehta",

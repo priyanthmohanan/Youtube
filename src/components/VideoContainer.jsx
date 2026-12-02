@@ -7,7 +7,6 @@ import { useSelector } from "react-redux";
 
 const VideoContainer = () => {
   const searchSuggestedVideos = useSelector((store) => store.video.selectedSuggestionVideo);
-  console.log("Search suggested videos from store:", searchSuggestedVideos);
   const [videos, setVideos] = useState([]);
   useEffect(() => {
     fetchVideos();

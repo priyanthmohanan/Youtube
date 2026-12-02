@@ -1,6 +1,9 @@
 import React from "react";
 import { commentsData } from "../utils/constant";
+
+
 const CommentsContainer = () => {
+  
   const Comment = ({ data }) => {
     const { name, comment, reply } = data;
     return (

@@ -1,5 +1,4 @@
 const VideoCard = ({ info }) => {
-  console.log("VideoCard info:", info);
   const { snippet, statistics } = info;
   const { channelTitle, title, thumbnails } = snippet;
   return (

@@ -45,14 +45,12 @@ const Head = () => {
       const res = await fetch(YOUTUBE_SEARCH_API_URL + suggestion);
       const jsonData = await res.json();
       const ids = jsonData.items.map((item) => item.id.videoId).join(",");
-      console.log("Fetched video IDs for suggestion:", ids);
 
       const videosRes = await fetch(YOUTUBE_VIDEO_BY_ID_API_URL + ids);
       const videosJson = await videosRes.json();
       dispatch(addSelectedSuggestionVideo(videosJson.items));
       navigate("/");
       dispatch(openNav());
-      console.log("Search results for suggestion:", videosJson);
     } catch (error) {
       console.error("Error fetching videos:", error);
     }
