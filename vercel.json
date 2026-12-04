@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/suggest",
+      "destination": "https://suggestqueries.google.com/complete/search"
+    },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
